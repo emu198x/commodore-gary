@@ -10,7 +10,7 @@
 //! wiring can swap inline bit tests for `gary.decode()` without
 //! observable change.
 
-use commodore_gary::{ChipSelect, Gary};
+use emu198x_commodore_gary::{ChipSelect, Gary};
 
 fn gary_a500_with_slow_ram() -> Gary {
     let mut g = Gary::new();
